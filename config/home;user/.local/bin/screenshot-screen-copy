@@ -1,4 +1,4 @@
 #!/bin/fish
 
 grim - | wl-copy
-notify-send -a "[Screenshot]" -r 8 -t 2000 -h string:fgcolor:"#50c7e3" "Screen copied"
+notify-send -a "[Screenshot]" -r 8 -t 1000 -h string:fgcolor:"#50c7e3" "Screen copied"

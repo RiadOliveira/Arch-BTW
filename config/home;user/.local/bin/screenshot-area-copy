@@ -6,4 +6,4 @@ if test -z "$GEOM"
 end
 
 grim -g "$GEOM" - | wl-copy
-and notify-send -a "[Screenshot]" -r 8 -t 2000 -h string:fgcolor:"#50c7e3" "Area copied"
+and notify-send -a "[Screenshot]" -r 8 -t 1000 -h string:fgcolor:"#50c7e3" "Area copied"

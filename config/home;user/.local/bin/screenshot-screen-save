@@ -4,4 +4,4 @@ set FILE ~/Screenshots/entire_screenshot_(date +%Y%m%d_%H%M%S).png
 
 grim "$FILE"
 and wl-copy < "$FILE"
-and notify-send -a "[Screenshot]" -r 8 -t 2000 -h string:fgcolor:"#50c7e3" "Screen saved"
+and notify-send -a "[Screenshot]" -r 8 -t 1000 -h string:fgcolor:"#50c7e3" "Screen saved"
