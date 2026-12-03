@@ -13,6 +13,7 @@ tree-sitter-cli
 lvm2
 apparmor
 ntfs-3g
+ntfsprogs
 e2fsprogs
 dosfstools
 exfatprogs
