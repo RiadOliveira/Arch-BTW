@@ -85,13 +85,14 @@ done
 gsettings set org.gnome.desktop.interface color-scheme prefer-dark
 
 # ───────────────────────────────────────────────
-# ▶ DOCKER CONFIG
+# ▶ DOCKER + CONTAINERD CONFIG
 # ───────────────────────────────────────────────
 
 sudo usermod -aG docker $USER
 
 # Change Docker data-root to user home path
 sudo sed -i "s|\"data-root\": \"/home/.*/\.docker-data\"|\"data-root\": \"/home/$USER/.docker-data\"|" /etc/docker/daemon.json
+sudo sed -i "s|^root = .*|root = \"/home/$USER/.containerd-data\"|" /etc/containerd/config.toml
 
 # ───────────────────────────────────────────────
 # ▶ GAMING CONFIGS
