@@ -96,4 +96,4 @@ hl.bind("Print", hl.dsp.exec_cmd("video-record screen"))
 hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd("video-record window"))
 hl.bind("CTRL + Print", hl.dsp.exec_cmd("video-record area"))
 
-hl.bind("mouse:276", hl.dsp.pass({ window = "class:^(discord)$" }))
+hl.bind("mouse:276", hl.dsp.send_shortcut({ mods = "Ctrl+Shift", key = "M", window = "class:^(discord)$" }))

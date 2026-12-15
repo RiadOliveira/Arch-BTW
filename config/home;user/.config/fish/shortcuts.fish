@@ -16,9 +16,9 @@ alias pac-cache='yes | yay -Scc'
 alias pac-clean='yay -Rns $(yay -Qdtq)'
 
 alias zen-browser='zen-browser --new-window about:newtab'
-alias discord='discord --ozone-platform=x11'
 alias beekeeper-studio='beekeeper-studio --ozone-platform=x11'
 
+alias discord="discord $ELECTRON_ARGS"
 alias obsidian="obsidian $ELECTRON_ARGS"
 alias chromium="chromium --user-data-dir=/tmp/chromium-temp-profile $ELECTRON_ARGS"
 
