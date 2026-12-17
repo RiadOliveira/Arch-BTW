@@ -1,5 +1,4 @@
 # Aliases
-alias pac='yay'
 alias cmd='command'
 
 alias pac-up='yay -Syu'
@@ -24,9 +23,6 @@ alias chromium="chromium --user-data-dir=/tmp/chromium-temp-profile $ELECTRON_AR
 
 alias emulator="uwsm app -- $ANDROID_HOME/emulator/emulator"
 
-alias code='nvim'
-alias calc='qalc'
-
 alias rm='trash-put'
 alias rm-trash='trash-rm'
 alias rmdir='trash-put'
@@ -41,17 +37,11 @@ alias service-check='systemctl --failed'
 alias docker-clean='docker system prune -a --volumes && docker volume prune -a'
 alias cache-clean='rm -rf ~/.cache && pnpm cache delete && pnpm store prune && npm cache clean --force && clean'
 
-alias cat='bat'
-alias man='batman'
-alias gp='batgrep'
-alias rg='batgrep'
-alias grep='batgrep'
-alias diff='batdiff'
-alias watch='batwatch'
-
-alias ls='eza'
 alias cd='z'
-alias find='fd'
+alias ls='eza'
+alias gp='batgrep'
+alias man='batman'
+alias diff='batdiff'
 
 # Abbreviations
 abbr -a --position anywhere -- --help '--help 2>&1 | bat -plhelp'
